@@ -157,6 +157,15 @@ export TWITTER_BEARER_TOKEN="AAAAAAAAAAAAAAAAAAAAA..."
 export TWITTER_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxx"
 export TWITTER_API_SECRET="xxxxxxxxxxxxxxxxxxxxxxxxx"
 ```
+**用途**: 官方 X/Twitter API 访问、基础搜索、账号数据
+
+### Xquik (X/Twitter Automation)
+```bash
+# 注册地址: https://dashboard.xquik.com/
+# OpenClaw 插件: openclaw plugins install npm:@xquik/tweetclaw
+export XQUIK_API_KEY="your-xquik-api-key"
+```
+**用途**: X/Twitter 搜索、回复检索、粉丝导出、媒体、私信、监控、Webhook、抽奖和需审批的发帖流程
 
 ### Telegram Bot
 ```bash
@@ -267,6 +276,7 @@ export OPENWEATHER_API_KEY="xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 | ⭐⭐⭐ | ElevenLabs | 5分钟 | 简单 | 10k字符/月 |
 | ⭐⭐⭐ | Tavily | 3分钟 | 简单 | 1000次/月 |
 | ⭐⭐ | Twitter | 30分钟 | 复杂 | 有限 |
+| ⭐⭐ | Xquik | 5分钟 | 简单 | 订阅/按需付费 |
 | ⭐⭐ | Replicate | 5分钟 | 简单 | 按需付费 |
 
 ### 推荐注册顺序
